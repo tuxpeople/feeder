@@ -1,5 +1,17 @@
 # Changelog
 
+## [1.0.3](https://github.com/tuxpeople/feeder/compare/v1.0.2...v1.0.3) (2026-12-12)
+
+
+### Dependencies
+
+* update image cgr.dev/chainguard/python to 0461311 ([#71](https://github.com/tuxpeople/feeder/issues/71)) ([b0c449f](https://github.com/tuxpeople/feeder/commit/b0c449fa0838aa8d5826508ddc7da45664de7bc0))
+* update image cgr.dev/chainguard/python to 1b04591 ([#74](https://github.com/tuxpeople/feeder/issues/74)) ([94f86d0](https://github.com/tuxpeople/feeder/commit/94f86d03cd1d32c6e940f6c8fd9afec52325f7b8))
+* update image cgr.dev/chainguard/python to 31e048d ([#75](https://github.com/tuxpeople/feeder/issues/75)) ([25c6028](https://github.com/tuxpeople/feeder/commit/25c602829a066b8ff9de91a69e942fa340f13aa2))
+* update image cgr.dev/chainguard/python to 79e8f77 ([#70](https://github.com/tuxpeople/feeder/issues/70)) ([701d627](https://github.com/tuxpeople/feeder/commit/701d627f771c9acdb4067490fbd4b30cc2fa7b47))
+* update image cgr.dev/chainguard/python to d8ff1d4 ([#73](https://github.com/tuxpeople/feeder/issues/73)) ([5cff256](https://github.com/tuxpeople/feeder/commit/5cff2567f5ff67c694aa3f8509f5252042e3bded))
+* update image cgr.dev/chainguard/python to ea8da0e ([#76](https://github.com/tuxpeople/feeder/issues/76)) ([186cd62](https://github.com/tuxpeople/feeder/commit/186cd627b8d0595312b87d1e1c72618bf366a545))
+
 ## [1.0.2](https://github.com/tuxpeople/feeder/compare/v1.0.1...v1.0.2) (2026-12-09)
 
 
